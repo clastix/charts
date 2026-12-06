@@ -2453,6 +2453,54 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: added
+          description: Scheduled defragmentation of the etcd members, managed by Kamaji through the DataStore (datastore.defragmentation)
+          links:
+            - name: GitHub PR
+              url: https://github.com/clastix/kamaji-etcd/pull/150
+        - kind: added
+          description: JSON schema validating the chart values (values.schema.json)
+          links:
+            - name: GitHub PR
+              url: https://github.com/clastix/kamaji-etcd/pull/150
+        - kind: added
+          description: Optional PodDisruptionBudget for the etcd pods (podDisruptionBudget)
+          links:
+            - name: GitHub PR
+              url: https://github.com/clastix/kamaji-etcd/pull/148
+      artifacthub.io/links: |
+        - name: CLASTIX
+          url: https://clastix.io
+        - name: Kamaji
+          url: https://kamaji.clastix.io
+        - name: support
+          url: https://clastix.io/support
+      artifacthub.io/operator: "true"
+      artifacthub.io/operatorCapabilities: Full Lifecycle
+    apiVersion: v2
+    appVersion: 3.6.12
+    created: "2026-12-06T12:25:37.01870215Z"
+    description: Helm chart for deploying a multi-tenant `etcd` cluster.
+    digest: dc0f2aa882ea8a7a4c217e6024fac3b6536fd61f70a6c230f7fa08de77657da6
+    home: https://github.com/clastix/kamaji-etcd
+    icon: https://github.com/clastix/kamaji/raw/master/assets/logo-colored.png
+    kubeVersion: '>=1.22.0-0'
+    maintainers:
+    - email: adriano@clastix.io
+      name: Adriano Pezzuto
+      url: https://clastix.io
+    - email: dario@clastix.io
+      name: Dario Tranchitella
+      url: https://clastix.io
+    name: kamaji-etcd
+    sources:
+    - https://github.com/clastix/kamaji-etcd
+    type: application
+    urls:
+    - https://clastix.github.io/charts/kamaji-etcd-0.19.0.tgz
+    version: 0.19.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
           description: Persistent Volume Claim retention policy
       artifacthub.io/links: |
         - name: CLASTIX
@@ -3498,4 +3546,4 @@ entries:
     urls:
     - https://clastix.github.io/charts/vsphere-csi-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T18:18:23.047460722Z"
+generated: "2026-12-06T12:25:37.017177169Z"
