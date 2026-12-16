@@ -2605,6 +2605,41 @@ entries:
     version: 0.17.0
   - annotations:
       artifacthub.io/changes: |
+        - kind: changed
+          description: Bumped etcd to v3.5.37
+      artifacthub.io/links: |
+        - name: CLASTIX
+          url: https://clastix.io
+        - name: Kamaji
+          url: https://kamaji.clastix.io
+        - name: support
+          url: https://clastix.io/support
+      artifacthub.io/operator: "true"
+      artifacthub.io/operatorCapabilities: Full Lifecycle
+    apiVersion: v2
+    appVersion: 3.5.37
+    created: "2026-12-16T14:47:58.595616247Z"
+    description: Helm chart for deploying a multi-tenant `etcd` cluster.
+    digest: 286583c825ae66a5b8660f4202e32da8a15759845a4b4e8ec3b4a7ee72051ad3
+    home: https://github.com/clastix/kamaji-etcd
+    icon: https://github.com/clastix/kamaji/raw/master/assets/logo-colored.png
+    kubeVersion: '>=1.22.0-0'
+    maintainers:
+    - email: adriano@clastix.io
+      name: Adriano Pezzuto
+      url: https://clastix.io
+    - email: dario@clastix.io
+      name: Dario Tranchitella
+      url: https://clastix.io
+    name: kamaji-etcd
+    sources:
+    - https://github.com/clastix/kamaji-etcd
+    type: application
+    urls:
+    - https://clastix.github.io/charts/kamaji-etcd-0.16.1.tgz
+    version: 0.16.1
+  - annotations:
+      artifacthub.io/changes: |
         - kind: added
           description: Persistent Volume Claim retention policy
       artifacthub.io/links: |
@@ -3546,4 +3581,4 @@ entries:
     urls:
     - https://clastix.github.io/charts/vsphere-csi-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-16T11:28:40.114761964Z"
+generated: "2026-12-16T14:47:58.593303048Z"
