@@ -2150,17 +2150,17 @@ entries:
       catalog.cattle.io/release-name: kamaji
     apiVersion: v2
     appVersion: latest
-    created: "2026-12-24T06:31:44.655205443Z"
+    created: "2026-12-24T14:40:59.231426173Z"
     dependencies:
     - condition: kamaji-etcd.deploy
       name: kamaji-etcd
       repository: https://clastix.github.io/charts
       version: '>=0.19.0'
     description: Kamaji is the Hosted Control Plane Manager for Kubernetes.
-    digest: 84aa931cb39ca24147e6d0054dba844e82519e2da9ec8954be4574219694f434
+    digest: add875d7c0ae20b32b641d6e331646fd550ff1f65497af99f2271ad7de3f4675
     home: https://github.com/clastix/kamaji
     icon: https://github.com/clastix/kamaji/raw/master/assets/logo-colored.png
-    kubeVersion: '>=1.21.0-0'
+    kubeVersion: '>=1.33.0-0'
     maintainers:
     - email: dario@tranchitella.eu
       name: Dario Tranchitella
@@ -2430,9 +2430,9 @@ entries:
           url: https://clastix.io/support
     apiVersion: v2
     appVersion: latest
-    created: "2026-12-24T06:31:44.659517135Z"
+    created: "2026-12-24T14:40:59.234057016Z"
     description: Kamaji is the Hosted Control Plane Manager for Kubernetes.
-    digest: 231d1df691bc130f8fb1246e0e307e92fc772da196f289be410f660643d87f0a
+    digest: 7b0c5a26e5bbbd96f96e054950ad80e4c5ab5ffd6000933fc400cf5b3f84f8d9
     home: https://github.com/clastix/kamaji
     icon: https://github.com/clastix/kamaji/raw/master/assets/logo-colored.png
     maintainers:
@@ -3581,4 +3581,4 @@ entries:
     urls:
     - https://clastix.github.io/charts/vsphere-csi-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-24T06:31:44.648272759Z"
+generated: "2026-12-24T14:40:59.227244763Z"
